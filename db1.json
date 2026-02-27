@@ -1,0 +1,337 @@
+[
+  {
+    "question": "Queries in Access can be used as",
+    "options": ["view, change and analyze data in different ways", "a source of records for forms and reports", "Only a", "Both a and b"],
+    "answer": "Both a and b"
+  },
+  {
+    "question": "To create queries in Access",
+    "options": ["You can drag and drop fields on query builders", "you can type the SQL command in SQL view", "You can use query wizard or design view", "All of above"],
+    "answer": "All of above"
+  },
+  {
+    "question": "Query design window has two parts. The upper part shows",
+    "options": ["Name of fields, field type and size", "Tables with fields and relationships between tables", "Criteria", "Sorting check boxes"],
+    "answer": "Tables with fields and relationships between tables"
+  },
+  {
+    "question": "What does the show check box in query design window indicate?",
+    "options": ["It indicates whether the field is to be used or not", "It indicates whether the field is to be displayed in query result or not", "It indicates whether the field names to be displayed in query result or not", "None of above"],
+    "answer": "It indicates whether the field is to be displayed in query result or not"
+  },
+  {
+    "question": "What is a form in MS Access?",
+    "options": ["It is a printed page where users will write their data to fill it up", "It is an input screen designed to make the viewing and entering data easier", "This is an important part of database used by analysts to draw conclusions", "All of above"],
+    "answer": "It is an input screen designed to make the viewing and entering data easier"
+  },
+  {
+    "question": "Which of the following statement is true",
+    "options": ["Reports can be used to retrieve data from tables and calculate", "Queries can be printed in well formatted manner and presented as the information", "Queries can include calculated fields that do not exist in table", "Reports and forms are similar but forms are used to print but reports to display on screen only"],
+    "answer": "Queries can include calculated fields that do not exist in table"
+  },
+  {
+    "question": "Two tables can be linked with relationship so that the data integrity can be enforced. Where can you find Relationship command",
+    "options": ["File menu", "View Menu", "Database Menu", "Tools Menu"],
+    "answer": "Tools Menu"
+  },
+  {
+    "question": "Which of the following is not a type of relationship that can be applied in Access database?",
+    "options": ["One to One", "One to Many", "Many to Many", "Many to One"],
+    "answer": "Many to One"
+  },
+  {
+    "question": "To create relationship between two tables",
+    "options": ["drag the primary key of a table into foreign key of another table", "drag the foreign key of a table into the primary key of another table", "drag any field from parent table and drop on child table", "Any of above can be done to create relationship"],
+    "answer": "drag the primary key of a table into foreign key of another table"
+  },
+  {
+    "question": "While creating relationship, when you drag a field of a field to drop into another table the mouse pointer changes into",
+    "options": ["a doctor's sign", "thin + sign", "outline rectangle", "None of above"],
+    "answer": "outline rectangle"
+  },
+  {
+    "question": "What happens when you release mouse pointer after you drop the primary key of a table into foreign key of another table?",
+    "options": ["A relationship is created", "Edit relationship dialog box appears", "Error occurs", "Nothing happens"],
+    "answer": "Edit relationship dialog box appears"
+  },
+  {
+    "question": "What do you mean by one to much relationship between Student and Class table?",
+    "options": ["One student can have many classes", "One class may have many student", "Many classes may have many students", "Many students may have many classes"],
+    "answer": "One student can have many classes"
+  },
+  {
+    "question": "What is the type of query that extracts data from a table and puts them into separate table?",
+    "options": ["Parameter Query", "Make Table Query", "Update Query", "Put Table Query"],
+    "answer": "Make Table Query"
+  },
+  {
+    "question": "What type of control in a form can display data from database table?",
+    "options": ["Bound Control", "Unbound Control", "Both of above", "None of above"],
+    "answer": "Bound Control"
+  },
+  {
+    "question": "To display value from table for a label control",
+    "options": ["Set the control source and record source from property panel", "Choose the database, table, field and select data value to display", "Look at the table and type value in the Caption", "set the record source property and then control source"],
+    "answer": "set the record source property and then control source"
+  },
+  {
+    "question": "Which of the following is not a section in Report Design window?",
+    "options": ["Report Header Section", "Page Header Section", "Summary Section", "Report Footer Section"],
+    "answer": "Summary Section"
+  },
+  {
+    "question": "You cannot import data into Access database from",
+    "options": ["dBase III database files", "Excel Spreadsheets", "Comma Delimited Text Files", "None of the above"],
+    "answer": "None of the above"
+  },
+  {
+    "question": "What are the different views to display a table?",
+    "options": ["Datasheet View", "Design View", "Pivoted Table & Pivot Chart View", "All Of Above"],
+    "answer": "All Of Above"
+  },
+  {
+    "question": "Which of the following creates a drop down list of values to choose from?",
+    "options": ["OLE Object", "Hyperlink", "Memo", "Lookup Wizard"],
+    "answer": "Lookup Wizard"
+  },
+  {
+    "question": "The command center of access file that appears when you create or open the MS-access database file.",
+    "options": ["Database Window", "Query Window", "Design View Window", "Switchboard"],
+    "answer": "Database Window"
+  },
+  {
+    "question": "The third stage in designing a database is when we analyze our tables more closely and create a _______ between tables",
+    "options": ["Relationship", "Join", "Query", "None of These"],
+    "answer": "Relationship"
+  },
+  {
+    "question": "In a database table, the category of information is called...",
+    "options": ["Tuple", "Field", "Record", "All of Above"],
+    "answer": "Field"
+  },
+  {
+    "question": "This key uniquely identifies each record",
+    "options": ["Primary Key", "Key Record", "Unique Key", "Field Name"],
+    "answer": "Primary Key"
+  },
+  {
+    "question": "It is an association established between common",
+    "options": ["Line", "Relationship", "Primary Key", "Records"],
+    "answer": "Relationship"
+  },
+  {
+    "question": "This is the stage in database design where one gathers and list all the necessary fields for the database project.",
+    "options": ["Data Definition", "Data Refinement", "Establishing Relationship", "None of the above"],
+    "answer": "Data Definition"
+  },
+  {
+    "question": "A database language concerned with the definition of the whole database structure and schema is____",
+    "options": ["DCL", "DML", "DDL", "All of Above"],
+    "answer": "DDL"
+  },
+  {
+    "question": "Which of the field has width 8 bytes?",
+    "options": ["Memo", "Number", "Date/time", "Hyperlink"],
+    "answer": "Date/time"
+  },
+  {
+    "question": "Which of the following statement is true?",
+    "options": ["Foreign Key Fields Don't Allow Duplicate Values", "In Primary Key Field You Can Enter Duplicate Value", "In an Indexed Field You May Or May Not Enter Duplicate Value Depending Upon Setting", "All Statements Are True"],
+    "answer": "In an Indexed Field You May Or May Not Enter Duplicate Value Depending Upon Setting"
+  },
+  {
+    "question": "Which of the following is/are database model?",
+    "options": ["Network Database Model", "Relational Database Model", "Object Oriented Database Model", "All of the above"],
+    "answer": "All of the above"
+  },
+  {
+    "question": "Microsoft access is a",
+    "options": ["RDBMS", "OODBMS", "ORDBMS", "Network Database Model"],
+    "answer": "RDBMS"
+  },
+  {
+    "question": "DCL provides commands to perform actions like",
+    "options": ["Change The Structure Of Tables", "Insert, Update Or Delete Records And Data Values", "Authorizing Access And Other Control Over Database", "None of above"],
+    "answer": "Authorizing Access And Other Control Over Database"
+  },
+  {
+    "question": "The database language that allows you to access or maintain data in a database",
+    "options": ["DCL", "DML", "DDL", "None Of Above"],
+    "answer": "DML"
+  },
+  {
+    "question": "What is the maximum length a text field can be?",
+    "options": ["120", "255", "265", "75"],
+    "answer": "255"
+  },
+  {
+    "question": "Which of the following is not a database object?",
+    "options": ["Tables", "Queries", "Relationships", "Reports"],
+    "answer": "Relationships"
+  },
+  {
+    "question": "A ________ enables you to view data from a table based on a specific criterion",
+    "options": ["Form", "Query", "Macro", "Report"],
+    "answer": "Query"
+  },
+  {
+    "question": "What are the columns in a Microsoft Access table called?",
+    "options": ["Rows", "Records", "Fields", "Columns"],
+    "answer": "Fields"
+  },
+  {
+    "question": "Which of the following is not a type of Microsoft access database object?",
+    "options": ["Table", "Form", "Worksheets", "Modules"],
+    "answer": "Worksheets"
+  },
+  {
+    "question": "What method can you use to add a new table to your database?",
+    "options": ["Use Design View to create a table", "Enter data directly by using a datasheet", "Both of above", "All of the above"],
+    "answer": "Both of above"
+  },
+  {
+    "question": "Which action do you use in a macro to automatically send a report snapshot in an email message?",
+    "options": ["Use mail", "Send object", "Run macro", "All of the above"],
+    "answer": "Run macro"
+  },
+  {
+    "question": "How can you display sales grouped by country, region, and salesperson, all at the same time?",
+    "options": ["Use the Sort Descending command.", "Use the Pivot table view command", "Use the find command on specified groups", "All of above"],
+    "answer": "Use the Pivot table view command"
+  },
+  {
+    "question": "The checking operation performed on input data is called the",
+    "options": ["Validation of data", "Verification of data", "Cross check", "Control of data"],
+    "answer": "Validation of data"
+  },
+  {
+    "question": "A form defines",
+    "options": ["Where data is placed on the screen", "The width of each field", "Both a and b", "All of the above"],
+    "answer": "Both a and b"
+  },
+  {
+    "question": "Which of the following database object hold data?",
+    "options": ["Forms", "Reports", "Queries", "Tables"],
+    "answer": "Tables"
+  },
+  {
+    "question": "Which of the following store command to retrieve data from database?",
+    "options": ["Forms", "Reports", "Queries", "Tables"],
+    "answer": "Queries"
+  },
+  {
+    "question": "Which of the following database object produces the final result to present?",
+    "options": ["Forms", "Reports", "Queries", "Tables"],
+    "answer": "Reports"
+  },
+  {
+    "question": "What Is the difference between 'open' and 'open exclusively'",
+    "options": ["Open Statement Opens Access Database Files And Open Exclusively Opens Database Files Of Other Program Like Oracle", "Open Exclusive Locks Whole Database So That No One Can Access It Whereas Open Locks Only The Record That Is Being Accessed", "Both Open And Open Exclusively Are Same", "Open Exclusive Command Does Not Exist In Ms-Access"],
+    "answer": "Open Exclusive Locks Whole Database So That No One Can Access It Whereas Open Locks Only The Record That Is Being Accessed"
+  },
+  {
+    "question": "Which of the following is a method to create a new table in MS-access?",
+    "options": ["Create Table In Design View", "Create Table Using Wizard", "Create Table By Entering Data", "All Of Above"],
+    "answer": "All Of Above"
+  },
+  {
+    "question": "To create a new table, in which method you don't need to specify the field type and size?",
+    "options": ["Create Table In Design View", "Create Table Using Wizard", "Create Table By Entering Data", "All Of Above"],
+    "answer": "Create Table By Entering Data"
+  },
+  {
+    "question": "When creating a new table which method can be used to choose fields from standard databases and tables",
+    "options": ["Create Table In Design View", "Create Table Using Wizard", "Create Table By Entering Data", "None Of Above"],
+    "answer": "Create Table Using Wizard"
+  },
+  {
+    "question": "In table design view, which key can be used to switch between the field names and properties panels?",
+    "options": ["F3", "F4", "F5", "F6"],
+    "answer": "F6"
+  },
+  {
+    "question": "In Table Design View What Are The First Column Of Buttons Used For",
+    "options": ["Indicate Primary Key", "Indicate Current Row", "Both Of Above", "None Of Above"],
+    "answer": "Both Of Above"
+  },
+  {
+    "question": "The default and maximum size of text field in access",
+    "options": ["50 And 255 Characters", "8 And 1 Gb", "266 Characters & 64000 Characters", "None of above"],
+    "answer": "50 And 255 Characters"
+  },
+  {
+    "question": "The size of yes no field is always",
+    "options": ["1 Bit", "1 Byte", "1 Character", "1 Gb"],
+    "answer": "1 Bit"
+  },
+  {
+    "question": "Which of the following is not a field type in access?",
+    "options": ["Memo", "Hyperlink", "OLE Object", "Lookup Wizard"],
+    "answer": "Lookup Wizard"
+  },
+  {
+    "question": "The size of a field with number data type cannot be",
+    "options": ["2", "4", "8", "16"],
+    "answer": "16"
+  },
+  {
+    "question": "Which field type will you select when creating a new table if you require to enter long text in that field?",
+    "options": ["Text", "Memo", "Currency", "Hyperlink"],
+    "answer": "Memo"
+  },
+  {
+    "question": "Which field type can store photos?",
+    "options": ["Hyperlink", "OLE", "Both Of These Can Be Used", "Access Tables Can't Store Photos"],
+    "answer": "OLE"
+  },
+  {
+    "question": "When entering field name, how many characters you can type in maximum?",
+    "options": ["60", "64", "68", "Any Number Of Characters"],
+    "answer": "64"
+  },
+  {
+    "question": "After entering all fields required for a table, if you realize that the third field is not needed, how will you remove?",
+    "options": ["You Need To Delete The Whole Table. There Is No Method To Remove A Particular Field Only.", "Delete All The Fields From Third Downwards And Reenter The Required Fields Again.", "Select The Third Column In Datasheet View Then Delete", "Select The Third Row In Table Design View Then Delete"],
+    "answer": "Select The Third Row In Table Design View Then Delete"
+  },
+  {
+    "question": "How can you define a field so that when entering data for that field it will display ****** instead of actual typed text",
+    "options": ["Input Mask", "Validation Rule", "Indexed", "IME Mode"],
+    "answer": "Input Mask"
+  },
+  {
+    "question": "A small button with three dots usually displayed at the right of field properties box",
+    "options": ["Make Button", "Expression Button", "Build Button", "None of Above"],
+    "answer": "Build Button"
+  },
+  {
+    "question": "To sort records in a table",
+    "options": ["Open Table, Click On The Field On Which The Sorting Is To Be Done, Then Click Sort Button On Database Toolbar", "Open Table, Click Sort Button On Database Toolbar, Choose Field Based On Which To Sort, Click Ok", "Click The Field Heading To Sort It Ascending Or Descending", "All Of Above"],
+    "answer": "Open Table, Click On The Field On Which The Sorting Is To Be Done, Then Click Sort Button On Database Toolbar"
+  },
+  {
+    "question": "How do you insert a graphic of your company's logo on a report?",
+    "options": ["Click the image button on the toolbox and drag on the report to draw a place holder for the graphics", "You can't. Microsoft Access won't let you insert graphics files.", "Select Insert > Picture from the menu", "Select Tools > Insert Picture from the menu"],
+    "answer": "Click the image button on the toolbox and drag on the report to draw a place holder for the graphics"
+  },
+  {
+    "question": "The Fill/Back Color button on the formatting toolbar applies color to:",
+    "options": ["The border of the selected control", "The text in the selected control", "All aspects of the control", "The background of the selected control"],
+    "answer": "The background of the selected control"
+  },
+  {
+    "question": "Which type of query extract the data and put them into separate table?",
+    "options": ["A parameter query", "A make-table query", "An update query", "A crosstab query"],
+    "answer": "A make-table query"
+  },
+  {
+    "question": "Which of the following criterion is NOT written using the proper syntax?",
+    "options": ["\"Haris\"", "<500", "NO VALUE", "Between #1/1/2000# and #12/31/2000#"],
+    "answer": "NO VALUE"
+  },
+  {
+    "question": "IF [Age]>65, \"Senior\", \"Adult & rdquo This expression is an example of:",
+    "options": ["A conditional expression", "Algebraic expression", "Something that belongs in a Microsoft Excel book", "A financial expression"],
+    "answer": "A conditional expression"
+  }
+]

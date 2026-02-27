@@ -1,0 +1,502 @@
+[
+  {
+    "question": "Which property determines what is displayed in a control?",
+    "options": ["The control source property", "The display property", "The comes from property", "The data property"],
+    "answer": "The control source property"
+  },
+  {
+    "question": "How can you view the properties of a form",
+    "options": ["Select View>Form properties form the menu", "Right click anywhere on the form and select properties form the shortcut menu", "Double click the form selector box in the upper left corner of the form", "All of the above"],
+    "answer": "Right click anywhere on the form and select properties form the shortcut menu"
+  },
+  {
+    "question": "Where you can keep the sum([Sales]) to calculate the totals for each month?",
+    "options": ["In the report footer section", "In the page footer section", "In the month group footer section", "In the summary section"],
+    "answer": "In the month group footer section"
+  },
+  {
+    "question": "What is the procedure for selecting multiple controls on a report?",
+    "options": ["Hold down the Shift key as you click each object that you want to select", "If the controls are aligned along a horizontal or vertical line, click the horizontal or vertical ruler above or to the left of the controls", "Hold the Ctrl key as you click each object that you want to select", "All of these"],
+    "answer": "Hold down the Shift key as you click each object that you want to select"
+  },
+  {
+    "question": "Which of the following database object can you import from one Microsoft Access database to another?",
+    "options": ["Queries", "Tables", "Forms", "All of the above"],
+    "answer": "All of the above"
+  },
+  {
+    "question": "What field type is used to store picture in a table?",
+    "options": ["Memo", "OLE", "Hyperlink", "None"],
+    "answer": "OLE"
+  },
+  {
+    "question": "How can you add a table to the Query design window?",
+    "options": ["Select Edit>Add Table from the menu", "Select Tools>Add table from the menu", "Click the Show Table button on the toolbar", "Select the table from the Table list on the toolbar"],
+    "answer": "Click the Show Table button on the toolbar"
+  },
+  {
+    "question": "Which of the following types of queries are action queries?",
+    "options": ["Update queries.", "Append Queries", "Parameter queries", "Both a and b"],
+    "answer": "Both a and b"
+  },
+  {
+    "question": "A query prompts a user for a data and then displays only records that contain the specified date. Which type of query is this?",
+    "options": ["A parameter query", "A crosstab query", "An update query", "An action query"],
+    "answer": "A parameter query"
+  },
+  {
+    "question": "Which of the following is NOT a report section?",
+    "options": ["Report Header section", "Summary section", "Page header section", "Details section"],
+    "answer": "Summary section"
+  },
+  {
+    "question": "You can display a database Object in design view by",
+    "options": ["Opening the database object and clicking the view button on the toolbar", "Selecting the database object and clicking the design button on the database window", "Selecting the database object and press Ctrl+V", "Opening the database object and selecting Tools>Design view"],
+    "answer": "Selecting the database object and clicking the design button on the database window"
+  },
+  {
+    "question": "How can you display the relationship in a database?",
+    "options": ["Select View > Relationship form the menu", "Click the Relationship button on the toolbar", "Select Edit >Relationship from the menu", "Click the Relationship button in the Database window"],
+    "answer": "Click the Relationship button on the toolbar"
+  },
+  {
+    "question": "If you are creating a cross tab query, what must table you are querying contain?",
+    "options": ["Lots of confusing information", "More than 100 records", "At least one field", "All of the above"],
+    "answer": "At least one field"
+  },
+  {
+    "question": "A query summarizes information in a grid, organized by regions and months. Which type of query is this?",
+    "options": ["An update query", "A parameter query", "An action query", "A cross tab query"],
+    "answer": "A cross tab query"
+  },
+  {
+    "question": "What type of text box does the toolbox and to a form?",
+    "options": ["Bound", "Rebound", "Calculated", "Unbound"],
+    "answer": "Unbound"
+  },
+  {
+    "question": "Which of the following database object is created first before any other created?",
+    "options": ["Table", "Form", "Report", "Query"],
+    "answer": "Table"
+  },
+  {
+    "question": "This type of database contains multiple tables that are connected to produce combined output from all tables.",
+    "options": ["Bound", "Linked", "Relational", "Joined"],
+    "answer": "Relational"
+  },
+  {
+    "question": "The 'Filter by selection' allows you to filter those records",
+    "options": ["That match the selected field", "That match the criteria specified", "That meet any of several criteria specified", "All of above"],
+    "answer": "That match the selected field"
+  },
+  {
+    "question": "The operation of checking input data against specified criteria is known as?",
+    "options": ["Data Verification", "Data Validation", "Cross Check", "Data Control"],
+    "answer": "Data Validation"
+  },
+  {
+    "question": "Some rules are set in databases to check and permit only correct values. What is this feature called?",
+    "options": ["Data Verification", "Auditing", "Data Filtering", "Data Validation"],
+    "answer": "Data Validation"
+  },
+  {
+    "question": "Database access levels are specified so as to define who can access what in a database. It is identified through",
+    "options": ["User ID", "Password", "Status", "None of above"],
+    "answer": "User ID"
+  },
+  {
+    "question": "What it is called to present information in a particular order based on numeric or alphabetical value?",
+    "options": ["Sorting", "Searching", "Arranging", "Cropping"],
+    "answer": "Sorting"
+  },
+  {
+    "question": "A collection of related records in database is known as a",
+    "options": ["Table", "Database", "File", "None of above"],
+    "answer": "File"
+  },
+  {
+    "question": "A part of database that stores complete information about an entity such as employee, sales, orders etc.",
+    "options": ["File", "Record", "Field", "Query"],
+    "answer": "Record"
+  },
+  {
+    "question": "To create this, you enter an expression in the design grid that instructs Access to perform a calculation using the current field values.",
+    "options": ["Formulated field", "Numeric field", "Formula field", "Calculated field"],
+    "answer": "Calculated field"
+  },
+  {
+    "question": "The ascending order of data hierarchy is?",
+    "options": ["Bit - Byte - Field - Record - File - Database", "Bit - Byte - Record - Field - File - Database", "Byte - Bit - Field - Record - File - Database", "Bit - Byte - Field - Record - Database - File"],
+    "answer": "Bit - Byte - Field - Record - File - Database"
+  },
+  {
+    "question": "Which of the following database object can be used if you need to mail the invoice to customers?",
+    "options": ["A form", "A Query", "A report", "Table"],
+    "answer": "A report"
+  },
+  {
+    "question": "Corrupted index file is corrected using",
+    "options": ["Modifying index", "Recreate index", "Update index", "Re-index"],
+    "answer": "Re-index"
+  },
+  {
+    "question": "In Access, this displays the results of a calculation in a query",
+    "options": ["Lookup field", "Calculated field", "Source field", "Child field"],
+    "answer": "Calculated field"
+  },
+  {
+    "question": "In Access, this operation copies a backup file from the storage medium back onto the computer",
+    "options": ["Recreate", "Restore", "Copy", "Structure"],
+    "answer": "Restore"
+  },
+  {
+    "question": "If you make an invalid entry in the Input Mask Wizard dialog box, this will display to advise you that the entry is not correct",
+    "options": ["Text error", "Validation error", "Literal error", "Entry error"],
+    "answer": "Validation error"
+  },
+  {
+    "question": "In the Form Wizard dialog box, the fields from the selected table are displayed in this list box.",
+    "options": ["All Fields", "All Records", "Available Records", "Available Fields"],
+    "answer": "Available Fields"
+  },
+  {
+    "question": "This form displays the field name labels down the left side of the column, with the data for each field just to the right of its corresponding label.",
+    "options": ["Tabular", "Justified", "Columnar", "Datasheet"],
+    "answer": "Columnar"
+  },
+  {
+    "question": "This form displays data in a table layout with field name labels across the top of the page and the corresponding data in rows and columns under each heading.",
+    "options": ["Columnar", "Justified", "Datasheet", "Tabular"],
+    "answer": "Tabular"
+  },
+  {
+    "question": "This form displays multiple records, one per row, in the Form window",
+    "options": ["Datasheet", "Tabular", "Columnar", "Justified"],
+    "answer": "Datasheet"
+  },
+  {
+    "question": "In this form, a single record may appear in multiple rows in the Form window in order to fully display the field name label and data.",
+    "options": ["Datasheet", "Tabular", "Justified", "Columnar"],
+    "answer": "Justified"
+  },
+  {
+    "question": "Which of the following is not a Form style available in the Form Wizard dialog box?",
+    "options": ["Blends", "Standard", "Stone", "Highlights"],
+    "answer": "Highlights"
+  },
+  {
+    "question": "You can move between fields in a form by using any of these keys except",
+    "options": ["Tab", "Enter", "Shift+Tab", "Page Up"],
+    "answer": "Page Up"
+  },
+  {
+    "question": "Queries are based on this, allowing you to use a query as the source for forms and reports",
+    "options": ["Filters", "Tables", "Records", "Fields"],
+    "answer": "Tables"
+  },
+  {
+    "question": "This type of query summarizes large amounts of data in easy-to-read, row-and-column format.",
+    "options": ["Crosstab", "Columnar", "Select", "Action"],
+    "answer": "Crosstab"
+  },
+  {
+    "question": "Which of the following is not one of the methods available in the New Query dialog box to create queries?",
+    "options": ["Design View", "Crosstab Query Wizard", "Simple Query Wizard", "Datasheet View"],
+    "answer": "Datasheet View"
+  },
+  {
+    "question": "This query wizard will create a select query.",
+    "options": ["Crosstab", "Find Duplicates", "Simple", "Design View"],
+    "answer": "Simple"
+  },
+  {
+    "question": "The quickest way to add a field to the Selected Fields list is to double-click its field name in this list.",
+    "options": ["Find Fields", "Search Fields", "Search Record", "Available Fields"],
+    "answer": "Available Fields"
+  },
+  {
+    "question": "The result of a query is displayed in a",
+    "options": ["Record", "Query datasheet", "Query table", "Form"],
+    "answer": "Query datasheet"
+  },
+  {
+    "question": "Changing the order of this in the query datasheet does not affect the field order in the table.",
+    "options": ["Record", "Row", "Column", "Sort"],
+    "answer": "Column"
+  },
+  {
+    "question": "In the second Sub form Wizard dialog box you specify the table to use as the data source and the",
+    "options": ["records from the selected form", "form from the selected table", "fields from the selected table", "content from the selected form"],
+    "answer": "fields from the selected table"
+  },
+  {
+    "question": "This is not one of the sections of the Form Design window",
+    "options": ["Form Footer", "Form Content", "Form Header", "Form Detail"],
+    "answer": "Form Content"
+  },
+  {
+    "question": "When you select this control, its associated text control is also selected and the two controls will act as one when manipulated.",
+    "options": ["Text", "Form", "Label", "Field"],
+    "answer": "Label"
+  },
+  {
+    "question": "In Access, this view is used to create and modify the structure of a form.",
+    "options": ["Normal", "Datasheet", "Form Design", "Control"],
+    "answer": "Form Design"
+  },
+  {
+    "question": "To set a password for the database, select ____ in the Microsoft Access Open window.",
+    "options": ["Open Read Only", "Open Write Only", "Open Explicit", "Open Exclusive"],
+    "answer": "Open Exclusive"
+  },
+  {
+    "question": "To enter the Input Mask Wizard",
+    "options": ["Click on the three dots to the right of the Caption entry field", "Click on the three dots to the right of the Format entry field", "Click on the Input Mask toolbar", "Click on the three dots to the right of the Input Mask entry field"],
+    "answer": "Click on the three dots to the right of the Format entry field"
+  },
+  {
+    "question": "Saving a database in Access is done",
+    "options": ["At the beginning of the database", "The first time you save data", "When closing the application", "During auto save"],
+    "answer": "At the beginning of the database"
+  },
+  {
+    "question": "The file extension for an Access 2003 database is",
+    "options": ["EXE", "DOC", "EXC", "MDB"],
+    "answer": "MDB"
+  },
+  {
+    "question": "Which of the following best describes the Grouped Report?",
+    "options": ["A part of report that can be generated by the report wizard", "A report that displays data that has been sorted in ascending or descending order", "A report that displays data grouped by fields you specify", "None of a the above"],
+    "answer": "A report that displays data grouped by fields you specify"
+  },
+  {
+    "question": "What is the use of description field in Table Design window?",
+    "options": ["The description will be displayed on status bar when entering data in datasheet view", "The description will be displayed on status bar when entering data in form", "Both of above", "None of a the above"],
+    "answer": "Both of above"
+  },
+  {
+    "question": "Which control does access use to link data access page components to access data?",
+    "options": ["Microsoft Dynamic Data Control", "Microsoft Data Connection Control", "Microsoft Office Data Source Control", "None of the above"],
+    "answer": "Microsoft Office Data Source Control"
+  },
+  {
+    "question": "Which program do you use to edit code for data access pages?",
+    "options": ["Microsoft script editor", "Microsoft code editor", "Microsoft data access pages editor", "None of above"],
+    "answer": "Microsoft script editor"
+  },
+  {
+    "question": "The way a particular application views the data from the database that the application uses is a",
+    "options": ["Module", "Relational model", "Schema", "Sub-schema"],
+    "answer": "Sub-schema"
+  },
+  {
+    "question": "Which of the following is a database management system?",
+    "options": ["MS-Word", "Lotus 1-2-3", "Oracle", "None of above"],
+    "answer": "Oracle"
+  },
+  {
+    "question": "What is the corresponding text for the <#1/1/95# validation rule setting?",
+    "options": ["Either a value less or more than 1,195", "Value must be less than 95 characters", "Enter a date before 1995", "All of above"],
+    "answer": "Enter a date before 1995"
+  },
+  {
+    "question": "What is the name of the Visual Basic Editor utility that allows you to view the Microsoft Access type library's available objects and members?",
+    "options": ["Object Viewer", "Object Browser", "Type Library Spy", "None of above"],
+    "answer": "Object Browser"
+  },
+  {
+    "question": "A computer language for informing the DBMS regarding the data structure used is",
+    "options": ["PASCAL", "DDL", "PROLOG", "FORTRAN"],
+    "answer": "DDL"
+  },
+  {
+    "question": "Which of the following is not a data type",
+    "options": ["Picture/graphic", "Data/time", "Text", "Number"],
+    "answer": "Picture/graphic"
+  },
+  {
+    "question": "The executive responsible for the data processing function in an organization is",
+    "options": ["PM", "DBMS", "DP", "DPM"],
+    "answer": "DP"
+  },
+  {
+    "question": "Which of the following is NOT a type of Microsoft Access database object?",
+    "options": ["Queries", "Workbooks", "Forms", "Tables"],
+    "answer": "Workbooks"
+  },
+  {
+    "question": "A file containing relatively permanent data is",
+    "options": ["Random file", "Transaction file", "Master file", "Sequential file"],
+    "answer": "Master file"
+  },
+  {
+    "question": "The complete picture of data stored in database is known as",
+    "options": ["Record", "Scheme", "System flowchart", "DBMS"],
+    "answer": "Scheme"
+  },
+  {
+    "question": "A subset of characters within a data field is known as",
+    "options": ["Record", "File", "Data string", "Byte"],
+    "answer": "Data string"
+  },
+  {
+    "question": "Data items grouped together for storage purposes are called a",
+    "options": ["Record", "Title", "List", "string"],
+    "answer": "Record"
+  },
+  {
+    "question": "Which of the following terms does not describe a database structure used by a DBMS to link data from several files?",
+    "options": ["Relational", "Structural", "Network", "All of the above"],
+    "answer": "Structural"
+  },
+  {
+    "question": "In a relational schema, each tuple is divided into fields called",
+    "options": ["Relations", "Domains", "Queries", "All of the above"],
+    "answer": "Domains"
+  },
+  {
+    "question": "How do you filter by selection?",
+    "options": ["Right click the field value and select filter by selection from the shortcut menu", "Find and double click the value on which you want to base the filter", "Find and select the value on which you want to base the filter and select tools>filter by selection from the menu", "None"],
+    "answer": "Right click the field value and select filter by selection from the shortcut menu"
+  },
+  {
+    "question": "What is a fast way to adjust the width of a column?",
+    "options": ["Right click the left side of the column heading", "Double click the left side of the column heading", "Double click the right side of the column heading", "Select tools > adjust column width from the menu"],
+    "answer": "Double click the right side of the column heading"
+  },
+  {
+    "question": "What are the columns in a Microsoft Access table called?",
+    "options": ["Rows", "Fields", "Cells", "Records"],
+    "answer": "Fields"
+  },
+  {
+    "question": "How do you update Pivot Table report data after changes are made to the source data?",
+    "options": ["Save your changes, close the workbook, and then reopen it.", "Select the Pivot Table worksheet and press F9 on the keyboard", "Click the report, and on the Pivot Table toolbar, click the refresh data button", "All of the above"],
+    "answer": "Click the report, and on the Pivot Table toolbar, click the refresh data button"
+  },
+  {
+    "question": "Database is evolved from the concept of......in mathematics",
+    "options": ["Vector", "Set theory", "statistic", "algebra"],
+    "answer": "Set theory"
+  },
+  {
+    "question": "DML does not include",
+    "options": ["selection", "deletion of table", "modification (updating)", "All of the above"],
+    "answer": "All of the above"
+  },
+  {
+    "question": "Each record in database is also",
+    "options": ["Data", "Tuple", "Domain", "Attribute"],
+    "answer": "Tuple"
+  },
+  {
+    "question": "E-R Model is",
+    "options": ["Symbolic representation of relationship between entities", "Diagrammatic representation of relationship between entities", "Graphical representation of relationship between entities", "All of the above"],
+    "answer": "All of the above"
+  },
+  {
+    "question": "You can import",
+    "options": ["Table", "Query", "Form", "All of above"],
+    "answer": "All of above"
+  },
+  {
+    "question": "To create from with multiple tables we should have",
+    "options": ["Query", "Relationship", "Merged table", "Macro"],
+    "answer": "Relationship"
+  },
+ {
+    "question": "The database file that contains the tables is called ....",
+    "options": ["Front end", "Remote", "Lookup", "Back End"],
+    "answer": "Back End"
+  },
+  {
+    "question": "When data is processed, we can achieve....",
+    "options": ["Information", "DBMS", "RDBMS", "Database"],
+    "answer": "Information"
+  },
+  {
+    "question": "Which is not valid data type in access?",
+    "options": ["Number", "Picture", "OLE", "Text"],
+    "answer": "Picture"
+  },
+  {
+    "question": "Which of the following is not method to create table in access?",
+    "options": ["Design View", "Table wizard", "Datasheet View", "Link table"],
+    "answer": "Link table"
+  },
+  {
+    "question": "Which of the following option is best suit for MS access?",
+    "options": ["Microsoft database", "RDBMS", "Back End", "DBMS"],
+    "answer": "Microsoft database"
+  },
+  {
+    "question": "Filter is in",
+    "options": ["Query", "Table", "Modules", "A and B"],
+    "answer": "A and B"
+  },
+  {
+    "question": "Primary key is essential for",
+    "options": ["Not to allow duplicate entry.", "Not to allow null values", "To create relationship", "All of the above"],
+    "answer": "All of the above"
+  },
+  {
+    "question": "Which one is odd?",
+    "options": ["Primary key don't allow duplicate entry", "Primary key doesn't accept null value", "Primary key is essential for relationship", "Primary key must be numeric field only"],
+    "answer": "Primary key must be numeric field only"
+  },
+  {
+    "question": "When primary key is applied to the field, the field",
+    "options": ["will not accept null values", "will not accept duplicates", "will accept null value and duplicate", "Both a & b"],
+    "answer": "Both a & b"
+  },
+  {
+    "question": "The text that is written inside 'Report Footer' on three-page long report, how many times will repeat the footer?",
+    "options": ["3 times", "2 times", "4 times", "will not repeat"],
+    "answer": "will not repeat"
+  },
+  {
+    "question": "Which statement is true?",
+    "options": ["Data and information are same", "Data is a raw form of information", "Data is processed to form information", "B and C"],
+    "answer": "B and C"
+  },
+  {
+    "question": "What is the difference between form and report?",
+    "options": ["form is an object and report are not", "form relies on report", "report relies on form", "form is the front-end part and report is the final output of database"],
+    "answer": "form is the front-end part and report is the final output of database"
+  },
+  {
+    "question": "A specialist in charge of the database of an organization. Select the best fit for answer.",
+    "options": ["Database management approach", "DBMS Uses", "Database administrators", "Query language"],
+    "answer": "Database administrators"
+  },
+  {
+    "question": "DBA does",
+    "options": ["Schema design", "Granting authentication to users", "performance management", "all of above"],
+    "answer": "Granting authentication to users"
+  },
+  {
+    "question": "SQL stands for",
+    "options": ["Structured Query line", "Structured Question line", "Structured Query Language", "Structured Question Language"],
+    "answer": "Structured Query Language"
+  },
+  {
+    "question": "Which of the following data type is used for Boolean value?",
+    "options": ["Currency", "Hyperlink", "Yes/no", "Lookup wizard"],
+    "answer": "Yes/no"
+  },
+  {
+    "question": "You have to set the validation rule for date should be 'earlier than today' which of the following is correct?",
+    "options": ["<=date()", "<=date()", "<date()", "<date"],
+    "answer": "<date()"
+  },
+  {
+    "question": "Report can be created from ..... table",
+    "options": ["Just one", "Many", "Three tables", "Two Tables"],
+    "answer": "Many"
+  },
+  {
+    "question": "The grand total is calculated in the ..... of report",
+    "options": ["Detail section", "Report Footer", "Group Footer", "Page Footer"],
+    "answer": "Report Footer"
+  }
+]

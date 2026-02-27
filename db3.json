@@ -1,0 +1,502 @@
+[
+  {
+    "question": "Database architecture has............different levels",
+    "options": ["4", "3", "2", "Any"],
+    "answer": "3"
+  },
+  {
+    "question": "The shortcut key for database window is",
+    "options": ["F1", "Shift+F6", "Shift + F11", "None of the above"],
+    "answer": "None of the above"
+  },
+  {
+    "question": "In MS-access, SQL statement can be written by choosing",
+    "options": ["Design view", "Datasheet view", "Query View", "SQL View"],
+    "answer": "SQL View"
+  },
+  {
+    "question": "Show table command is in.......menu of query design view.",
+    "options": ["Query", "Insert", "Record", "None"],
+    "answer": "Query"
+  },
+  {
+    "question": "User cannot make duplicate entry because of the following property",
+    "options": ["Indexed", "Required", "Validation", "Default value"],
+    "answer": "Indexed"
+  },
+  {
+    "question": "View level of database architecture is also called",
+    "options": ["Super schema", "Sub schema", "Logical schema", "None"],
+    "answer": "Sub schema"
+  },
+  {
+    "question": "The shortcut key to hide toolbar in database window is...",
+    "options": ["Ctrl+5", "Alt+H", "Both a & b", "None of the above"],
+    "answer": "None of the above"
+  },
+  {
+    "question": "Ms-Access is a",
+    "options": ["Server based database", "Desktop database", "Both a & b", "Depends upon version"],
+    "answer": "Desktop database"
+  },
+  {
+    "question": "MS access 2000 is run on",
+    "options": ["MS Jet Engine 3.5", "MS Jet Engine 4.7", "MS Jet Engine 4", "None"],
+    "answer": "MS Jet Engine 4"
+  },
+  {
+    "question": "There are............types of cardinality in database",
+    "options": ["1", "2", "3", "Many"],
+    "answer": "3"
+  },
+  {
+    "question": "Relational algebra is a",
+    "options": ["Symbolic representation of relationship between entities", "Graphical representation of relationship between entities", "Diagrammatic representation of relationship between entities", "All of the above"],
+    "answer": "Diagrammatic representation of relationship between entities"
+  },
+  {
+    "question": "Schema is the",
+    "options": ["Database design and structure", "Database design and its database", "Database view", "All of the above"],
+    "answer": "Database design and structure"
+  },
+  {
+    "question": "Instance is the",
+    "options": ["Database structure", "Data of database at particular time", "Design of schema", "None"],
+    "answer": "Data of database at particular time"
+  },
+  {
+    "question": "......is a Dynaset",
+    "options": ["Table", "Query", "Macro", "Modules"],
+    "answer": "Table"
+  },
+  {
+    "question": "Data can be entered into the table by using",
+    "options": ["Form", "Report", "a and b", "None of the above"],
+    "answer": "Form"
+  },
+  {
+    "question": "DDL includes",
+    "options": ["Creating table", "Altering fields of table", "Altering data in table", "Deleting table"],
+    "answer": "Creating table"
+  },
+  {
+    "question": "Dr. E. F. code introduced .......Rules for relational Database",
+    "options": ["7", "9", "12", "6"],
+    "answer": "12"
+  },
+  {
+    "question": "Fields are also termed as",
+    "options": ["Column", "Record", "Entity", "Row"],
+    "answer": "Column"
+  },
+  {
+    "question": "If you want to create a relationship then master table has... and transaction table has...",
+    "options": ["Index key", "Foreign key, Primary key", "Primary key, Foreign key", "None"],
+    "answer": "Primary key, Foreign key"
+  },
+  {
+    "question": "Macro can be associated with",
+    "options": ["Table", "Report", "Query", "Form"],
+    "answer": "Form"
+  },
+  {
+    "question": "Switchboard is a ...... object",
+    "options": ["Query", "Form", "Table", "Macro"],
+    "answer": "Form"
+  },
+  {
+    "question": "Which operation creates the new database....",
+    "options": ["Open", "Save", "Create", "All of the above"],
+    "answer": "Create"
+  },
+  {
+    "question": "You have to apply the constraint of 'not null' values, then which property you will apply.",
+    "options": ["Primary key", "Index", "Required", "a and c"],
+    "answer": "Required"
+  },
+  {
+    "question": "Collection of data with application to retrieves, modify and delete is known an",
+    "options": ["Database", "DBMS", "RDBMS", "Information"],
+    "answer": "Database"
+  },
+  {
+    "question": "Database system consist of",
+    "options": ["Database only", "Database and information", "DBMS and database", "Information"],
+    "answer": "DBMS and database"
+  },
+  {
+    "question": "Hierarchy data model supports",
+    "options": ["Many to many", "One to many", "a and b", "None"],
+    "answer": "One to many"
+  },
+  {
+    "question": "If you want to set a database password then you should open a file in",
+    "options": ["Exclusive Mode", "Shared Mode", "Read/Write Mode", "Read only Mode"],
+    "answer": "Exclusive Mode"
+  },
+  {
+    "question": "Set of actions contained in one object is known as",
+    "options": ["Form", "Report", "Macro", "Program"],
+    "answer": "Macro"
+  },
+  {
+    "question": "Table, forms, queries, reports are the",
+    "options": ["Object", "Field", "Database", "Options"],
+    "answer": "Object"
+  },
+  {
+    "question": "The special form that links different objects for integration is called",
+    "options": ["Auto form", "Package Form", "Entry Form", "Switchboard"],
+    "answer": "Switchboard"
+  },
+  {
+    "question": "MS-access from is also termed as.....in database terminology",
+    "options": ["Back End", "Application", "Middle Edge", "Front End"],
+    "answer": "Front End"
+  },
+  {
+    "question": "If you copy a table in MS access 2000 then you can",
+    "options": ["Copy Table structure only", "Append the Data to existing table", "Table Structure and Data", "Copy data only"],
+    "answer": "Table Structure and Data"
+  },
+  {
+    "question": "How many types of filers are there in MS access?",
+    "options": ["2", "3", "4", "5"],
+    "answer": "3"
+  },
+  {
+    "question": "DBMS stand for",
+    "options": ["Database Managerial System", "Database Basic Managerial System", "Database Management System", "Data Basic Management System"],
+    "answer": "Database Management System"
+  },
+  {
+    "question": "Data can be defined as",
+    "options": ["Information", "Raw facts", "Re-accessed information", "None"],
+    "answer": "Raw facts"
+  },
+  {
+    "question": "......object is used to print",
+    "options": ["Form", "Report", "Macro", "All"],
+    "answer": "Report"
+  },
+  {
+    "question": "SQL specific queries in MS access are",
+    "options": ["Union", "Select Queries", "Data Definition", "a and c"],
+    "answer": "Select Queries"
+  },
+  {
+    "question": "Which is not the object of access database?",
+    "options": ["Filter", "Query", "Report", "Form"],
+    "answer": "Filter"
+  },
+  {
+    "question": "You can link",
+    "options": ["1/0", "T/F", "Yes/no", "None"],
+    "answer": "Yes/no"
+  },
+  {
+    "question": "While creating the relationship, the \"enforced referential integrity\" means",
+    "options": ["Value cannot be entered into second table other than specified in the first table's field", "Value can be entered into the second table other than specified in the first's table's field", "Cannot make null entries", "Cannot make entries."],
+    "answer": "Value cannot be entered into second table other than specified in the first table's field"
+  },
+  {
+    "question": "Which of the following is the type of report creating method?",
+    "options": ["Page wizard", "Report wizard", "Print layout wizard", "None"],
+    "answer": "Report wizard"
+  },
+  {
+    "question": "Which of the following is not a database management tools?",
+    "options": ["Oracle", "MYSQL", "Sybase", "PL/I"],
+    "answer": "PL/I"
+  },
+  {
+    "question": "Which is not part of report?",
+    "options": ["Page footer", "Report footer", "Detail", "Title"],
+    "answer": "Title"
+  },
+  {
+    "question": "We can link",
+    "options": ["Macro", "Form", "Table", "All of the above"],
+    "answer": "Table"
+  },
+  {
+    "question": "To modify a form, you will go from",
+    "options": ["Run View", "Datasheet View", "Form View", "Design View"],
+    "answer": "Design View"
+  },
+  {
+    "question": "To add the data on the table, which of the following query, you will use.",
+    "options": ["Select query", "Update query", "Append query", "None of the above"],
+    "answer": "Append query"
+  },
+  {
+    "question": "To create the input mask for letter (A to Z), entry required, which of the following character is used",
+    "options": ["L", "?", "&", "*"],
+    "answer": "L"
+  },
+  {
+    "question": "We can create a table with",
+    "options": ["Data sheet view", "Import table", "Link table", "All of the above"],
+    "answer": "Data sheet view"
+  },
+  {
+    "question": "Which data types support large number of text (characters)?",
+    "options": ["Memo", "Text", "OLE object", "Look up wizard"],
+    "answer": "Memo"
+  },
+  {
+    "question": "Which of the following is RDBMS?",
+    "options": ["MS access", "FoxPro", "dBase", "PL/1"],
+    "answer": "MS access"
+  },
+  {
+    "question": "Which of the following is the type of report creating method?",
+    "options": ["Page wizard", "Report wizard", "Print layout wizard", "None"],
+    "answer": "Report wizard"
+  },
+  {
+    "question": "Yes/no stores the Boolean value for the particular file these values are either.....or.....",
+    "options": ["1/0", "T/F", "Yes/no", "None"],
+    "answer": "1/0"
+  },
+  {
+    "question": "Maximum length of field name",
+    "options": ["50", "55", "64", "56"],
+    "answer": "64"
+  },
+  {
+    "question": ".....is a back end object of MS access.",
+    "options": ["Table", "Query", "Relationship", "Properties"],
+    "answer": "Table"
+  },
+  {
+    "question": "Association among entities is expressed in the term of",
+    "options": ["Attribute", "Query", "Relationship", "Properties"],
+    "answer": "Relationship"
+  },
+  {
+    "question": "DCL is a part of DBMS and it stands for",
+    "options": ["Data count Language", "Data confirm Language", "Data control Language", "Data Console Language"],
+    "answer": "Data control Language"
+  },
+  {
+    "question": "Example of ORDBMS is",
+    "options": ["FoxPro", "Excel", "MS access", "None"],
+    "answer": "MS access"
+  },
+  {
+    "question": "How many types of queries are in MS access?",
+    "options": ["4", "6", "5", "7"],
+    "answer": "5"
+  },
+  {
+    "question": "Which option will allow you to view a field at left even if you have scrolled to right with table having many fields...?",
+    "options": ["Filter", "Unhide", "Freeze", "Scroll"],
+    "answer": "Freeze"
+  },
+  {
+    "question": "Memo field stores",
+    "options": ["Pictures", "Text", "Sound", "Hyperlink"],
+    "answer": "Text"
+  },
+  {
+    "question": "Which component of MS-Access allow you to enter data",
+    "options": ["Query", "Form", "Report", "Both a and b"],
+    "answer": "Both a and b"
+  },
+  {
+    "question": "Default sub data type of Number data type of MS-Access",
+    "options": ["Integer", "Long integer", "Single", "Double"],
+    "answer": "Long integer"
+  },
+  {
+    "question": "Primary key does not accept",
+    "options": ["Text", "Null value", "Number", "No one of the above"],
+    "answer": "Null value"
+  },
+  {
+    "question": "The object of access that stores the data is known as...",
+    "options": ["Query", "Table", "Form", "Report"],
+    "answer": "Table"
+  },
+  {
+    "question": "........uniquely identifies any field.",
+    "options": ["Index", "Memo field", "Primary key", "Query"],
+    "answer": "Primary key"
+  },
+  {
+    "question": "The extension of database file in Access is...",
+    "options": [".DBF", ".MDB", ".DMB", ".DBM"],
+    "answer": ".MDB"
+  },
+  {
+    "question": "The maximum text field size in Access...",
+    "options": ["50", "10", "256", "255"],
+    "answer": "255"
+  },
+  {
+    "question": "Which of the following is the database software?",
+    "options": ["MS DOS", "MS ACCESS", "MS WORD", "MS EXCEL"],
+    "answer": "MS ACCESS"
+  },
+  {
+    "question": "Storage size of data/time data type is...",
+    "options": ["8 byte", "4 byte", "3 byte", "32 byte"],
+    "answer": "8 byte"
+  },
+  {
+    "question": "Which component of MS access allows you to enter data?",
+    "options": ["Query", "Forms", "Report", "Both a and b"],
+    "answer": "Both a and b"
+  },
+  {
+    "question": "A column in Access table is...",
+    "options": ["Field", "Query", "Database", "Record"],
+    "answer": "Field"
+  },
+  {
+    "question": "........is a database management system",
+    "options": ["Dbase III+", "MSAV", "EXCEL", "All of the above"],
+    "answer": "Dbase III+"
+  },
+  {
+    "question": "It uniquely identifies a record",
+    "options": ["Secondary key", "Primary key", "Field name", "No one"],
+    "answer": "Primary key"
+  },
+  {
+    "question": "The type of key or field that cannot hold duplicate data",
+    "options": ["Primary key", "Foreign key", "Both of the above", "No one of the above"],
+    "answer": "Primary key"
+  },
+  {
+    "question": "Table can be created in MS-Access",
+    "options": ["One method", "Two method", "Three method", "No one of the above"],
+    "answer": "Three method"
+  },
+  {
+    "question": "The field size of YES/NO data type is...",
+    "options": ["1-bit", "1 byte", "1 nibble", "No one of the above"],
+    "answer": "1-bit"
+  },
+  {
+    "question": "Which of the following is the example of the database?",
+    "options": ["dBase", "MS-Access", "Telephone directory", "All of the above"],
+    "answer": "All of the above"
+  },
+  {
+    "question": "The logical data type of MS-ACCESS is...",
+    "options": ["YES/NO", "ONE /OFF", "TRUE/FALSE", "All of the above"],
+    "answer": "All of the above"
+  },
+  {
+    "question": "..... is the DBMS",
+    "options": ["Fox pro", "MS-Excel", "Lotus-123", "All of the above"],
+    "answer": "Fox pro"
+  },
+  {
+    "question": "What is the function of Radio button?",
+    "options": ["to select multiple option", "to select single option", "to select all option", "all of the above"],
+    "answer": "to select single option"
+  },
+  {
+    "question": "What is the purpose of query?",
+    "options": ["input data", "output data", "filter and sort", "all of the above"],
+    "answer": "all of the above"
+  },
+  {
+    "question": "Number incremented is done by",
+    "options": ["Auto number", "Auto increment", "Auto cad", "Auto increase"],
+    "answer": "Auto number"
+  },
+  {
+    "question": "What is the function of relationship?",
+    "options": ["Relate multiple tables", "Relate multiple forms", "Relate table and forms", "Relate queries and form"],
+    "answer": "Relate multiple tables"
+  },
+  {
+    "question": "Which of the following data type does not exist in access?",
+    "options": ["Number", "Picture", "Memo", "Text"],
+    "answer": "Picture"
+  },
+  {
+    "question": "What is there in record?",
+    "options": ["Collection of fields", "Collection of number", "Collection of rows", "All of the above"],
+    "answer": "Collection of fields"
+  },
+  {
+    "question": "Which of the following is not a numeric data type?",
+    "options": ["Byte", "Bit", "Single", "Double"],
+    "answer": "Bit"
+  },
+  {
+    "question": "Which object uses table and report?",
+    "options": ["Switch board", "Query", "Report", "Form"],
+    "answer": "Switch board"
+  },
+  {
+    "question": "How many relations can be formed with two tables?",
+    "options": ["One", "Two", "Three", "Four"],
+    "answer": "Two"
+  },
+  {
+    "question": "Which one is unique field?",
+    "options": ["Primary key", "Foreign key", "Index key", "No one of the above"],
+    "answer": "Primary key"
+  },
+  {
+    "question": "Which is not a data field type?",
+    "options": ["OLE", "Memo", "Lookup wizard", "Email"],
+    "answer": "Email"
+  },
+  {
+    "question": "What is the full form of E-R diagram?",
+    "options": ["Engineer relational diagram", "Entity relational diagram", "External relational diagram", "External relational diagram"],
+    "answer": "Entity relational diagram"
+  },
+  {
+    "question": "Data is",
+    "options": ["raw facts", "processed details", "data records", "no one of the above"],
+    "answer": "raw facts"
+  },
+  {
+    "question": "Which of the following is not a relationship type?",
+    "options": ["Many to many", "Many to one", "One to many", "One to one"],
+    "answer": "Many to one"
+  },
+  {
+    "question": "What function does form?",
+    "options": ["Adding", "Deleting", "Modify", "All of the above"],
+    "answer": "All of the above"
+  },
+  {
+    "question": "Which of the following is not a database object?",
+    "options": ["Form", "Table", "Report", "Datasheet"],
+    "answer": "Datasheet"
+  },
+  {
+    "question": "Table is a......",
+    "options": ["Row and column", "Field/column", "Rows and chart", "No one of the above"],
+    "answer": "Row and column"
+  },
+  {
+    "question": "In Access which wild card is not mostly used?",
+    "options": ["!", "#", "?", "*"],
+    "answer": "!"
+  },
+  {
+    "question": "Which is the database application?",
+    "options": ["Excel", "Access", "Spread sheet", "All of the above"],
+    "answer": "Access"
+  },
+  {
+    "question": "Which is the database program?",
+    "options": ["Oracle", "Word", "Excel", "No one"],
+    "answer": "Oracle"
+  },
+  {
+    "question": "In access to insert picture the data type is used",
+    "options": ["OLE", "Hyperlink", "Lookup wizard", "Picture"],
+    "answer": "OLE"
+  }
+]
